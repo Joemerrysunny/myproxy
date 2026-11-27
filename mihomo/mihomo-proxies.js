@@ -62,11 +62,11 @@ if (home === true || home === 'true') {
     config['proxy-groups'].push(homeGroup)
 
     // 4. 添加 home rule
-    const homeRule = 'IP-CIDR,172.16.1.0/24,HOME,no-resolve'
+    const homeRule = 'IP-CIDR,192.168.18.0/24,HOME,no-resolve'
     config.rules.unshift(homeRule)
 
     // 5. 处理 xiaojinli.xyz 规则 (新增或修改)
-    const targetKey = 'DOMAIN-SUFFIX,xiaojinli.xyz';
+    const targetKey = 'DOMAIN-SUFFIX,chang.mobi';
     const targetRule = `${targetKey},HOME`;
     let isRuleFound = false;
 
